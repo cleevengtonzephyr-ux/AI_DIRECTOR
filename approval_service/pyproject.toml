@@ -4,7 +4,7 @@ version = "0.1.0"
 description = "Isolated dependencies for the mock-only approval service"
 requires-python = ">=3.14.4,<3.15"
 dependencies = [
-    "fido2==2.2.1",
+    "fido2==2.3.0",
     "PyJWT[crypto]==2.15.1",
 ]
 
